@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.soritravel.app",
+      "sha256_cert_fingerprints": [
+        "98:E6:E4:AE:4E:0D:7E:B3:4B:7F:2F:F6:3E:B1:B2:D5:9D:05:00:42:C5:7B:88:0A:F8:44:7F:40:BC:9B:79:77"
+      ]
+    }
+  }
+]
